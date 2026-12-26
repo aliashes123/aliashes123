@@ -1,6 +1,6 @@
 # Hi, I'm Ali 👋
 
-I'm the founder of **[Brandy](https://hibrandy.com)**, a tool that shows brands where they show up, or get left out, in AI search answers.
+I'm the founder of **[Brandy](https://hibrandy.com)** & **[Brandilite](https://brandilite.com)**, a tool that shows brands where they show up, or get left out, in AI search answers.
 
 Most of my work sits where SEO meets AI search: how ChatGPT, Gemini, Perplexity, Claude and Grok decide which brands to name, which sources they cite, and what a site needs so AI crawlers can actually read it.
 
